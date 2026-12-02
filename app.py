@@ -52,10 +52,10 @@ with st.spinner("Анализируем фильм..."):
         st.success(f"Найдено сцен: {len(scenes)}")
         st.info("Теперь нажми «Создать нарезки».")
 if "scenes" in st.session_state:
-if st.button("✂️ Создать нарезки"):
-path = st.session_state["video_path"]
-scenes = st.session_state["scenes"]
-total = st.session_state["total"]
+    if st.button("✂️ Создать нарезки"):
+     path = st.session_state["video_path"]
+     scenes = st.session_state["scenes"]
+     total = st.session_state["total"]
 
     cap = cv2.VideoCapture(path)
     scored = []
