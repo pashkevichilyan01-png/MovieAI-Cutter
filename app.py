@@ -495,7 +495,7 @@ files = st.session_state.get("clip_files") or []
 if files:
     with st.expander(f"Отдельные ролики ({len(files)})"):
         for item in files:
-            st.text(f"{os.path.basename(item)}  {os.path.getsize(item) / 1024 ** 2:.1f} МБ")
+            st.text(f"{os.path.basename(item)}  {os.path.getsize(item) / 20480 ** 2:.1f} МБ")
 
 if st.session_state.get("source_path"):
     if st.button("🧹 Очистить и начать заново"):
