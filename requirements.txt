@@ -1,0 +1,7 @@
+streamlit
+opencv-python-headless
+scenedetect[opencv]
+numpy
+pandas
+Pillow
+moviepy
