@@ -160,10 +160,7 @@ if "scenes" in st.session_state:
                             (score / samples, start, end)
                         )
 
-            cap
-
-
-()
+            cap.release()
 
             scored.sort(reverse=True)
 
