@@ -23,10 +23,11 @@ format_func=lambda x: f"{x} секунд" if x < 60 else f"{x // 60} минут"
 )
 
 if uploaded and st.button("🔍 Анализировать фильм"):
-fd, path = tempfile.mkstemp(suffix=os.path.splitext(uploaded.name)[1])
-os.close(fd)
+    fd, path = tempfile.mkstemp(suffix=os.path.splitext(uploaded.name)[1])
+    os.close(fd)
+
 with open(path, "wb") as f:
-f.write(uploaded.getbuffer())
+    f.write(uploaded.getbuffer())
 
 with st.spinner("Анализируем фильм..."):
     video = open_video(path)
