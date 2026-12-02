@@ -1,7 +1,5 @@
-streamlit
-opencv-python-headless
-scenedetect[opencv]
-numpy
-pandas
-Pillow
+streamlit==1.41.1
+numpy==1.26.4
+opencv-python-headless==4.10.0.84
+scenedetect==0.6.4
 imageio-ffmpeg
