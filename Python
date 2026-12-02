@@ -1,0 +1,7 @@
+import streamlit as st, traceback
+
+try:
+    main()          # ваш код запуска
+except Exception:
+    st.error("Ошибка приложения")
+    st.code(traceback.format_exc())
