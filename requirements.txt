@@ -4,5 +4,4 @@ scenedetect[opencv]
 numpy
 pandas
 Pillow
-moviepy
 imageio-ffmpeg
